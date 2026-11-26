@@ -1,7 +1,9 @@
 # fungystd
 fungystd for c/c++
 
-it forked mystd project in [github](https://github.org/Noksek2/mystd_noksek), [codeberg](https://codeberg.org/Noksek/mystd_noksek)
+it forked mystd project in 
+- https://github.org/Noksek2/mystd_noksek
+- https://codeberg.org/Noksek/mystd_noksek
 
 ## MPL
 harplicense part excluded.
