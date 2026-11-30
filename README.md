@@ -2,7 +2,7 @@
 fungystd for c/c++
 
 it forked mystd project in 
-- https://github.org/Noksek2/mystd_noksek
+- https://github.com/Noksek2/mystd_noksek
 - https://codeberg.org/Noksek/mystd_noksek
 
 ## MPL
